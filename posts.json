@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "welcome",
+    "title": "Welcome to my new blog",
+    "date": "2025-12-10",
+    "description": "Getting started with this blog — built with plain HTML/CSS/JS.",
+    "tags": ["intro","personal"],
+    "content": "<p>Hello! This is the first post. You can write <strong>HTML</strong> inside the content field of posts.json. For more advanced workflows, you can switch to Markdown + a build step later.</p><h2>Why plain HTML/JS?</h2><p>Because it's simple to host and easy to learn.</p>"
+  },
+  {
+    "slug": "how-to-code",
+    "title": "How to learn programming quickly",
+    "date": "2025-12-08",
+    "description": "A few tips and the study plan I used.",
+    "tags": ["coding","study"],
+    "content": "<p>Start with fundamentals. Practice daily. Build small projects. Repeat.</p><p>Here's a small checklist:</p><ul><li>HTML & CSS basics</li><li>JavaScript core concepts</li><li>Build projects</li></ul>"
+  },
+  {
+    "slug": "how-to-code",
+    "title": "How to learn programming quickly",
+    "date": "2025-12-08",
+    "description": "A few tips and the study plan I used.",
+    "tags": ["coding","study"],
+    "content": "<p>Start with fundamentals. Practice daily. Build small projects. Repeat.</p><p>Here's a small checklist:</p><ul><li>HTML & CSS basics</li><li>JavaScript core concepts</li><li>Build projects</li></ul>"
+  },
+  {
+    "slug": "how-to-code",
+    "title": "How to learn programming quickly",
+    "date": "2025-12-08",
+    "description": "A few tips and the study plan I used.",
+    "tags": ["coding","study"],
+    "content": "<p>Start with fundamentals. Practice daily. Build small projects. Repeat.</p><p>Here's a small checklist:</p><ul><li>HTML & CSS basics</li><li>JavaScript core concepts</li><li>Build projects</li></ul>"
+  },
+  {
+    "slug": "how-to-code",
+    "title": "How to learn programming quickly",
+    "date": "2025-12-08",
+    "description": "A few tips and the study plan I used.",
+    "tags": ["coding","study"],
+    "content": "<p>Start with fundamentals. Practice daily. Build small projects. Repeat.</p><p>Here's a small checklist:</p><ul><li>HTML & CSS basics</li><li>JavaScript core concepts</li><li>Build projects</li></ul>"
+  },
+  {
+    "slug": "how-to-code",
+    "title": "How to learn programming quickly",
+    "date": "2025-12-08",
+    "description": "A few tips and the study plan I used.",
+    "tags": ["coding","study"],
+    "content": "<p>Start with fundamentals. Practice daily. Build small projects. Repeat.</p><p>Here's a small checklist:</p><ul><li>HTML & CSS basics</li><li>JavaScript core concepts</li><li>Build projects</li></ul>"
+  }
+]

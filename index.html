@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Blog</title>
+  <meta name="description" content="A simple blog built with HTML, CSS and JS" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">Pen & Pixel</a>
+
+      <div class="controls">
+        <input id="search" type="search" placeholder="Search posts..." aria-label="Search posts" />
+      </div>
+    </div>
+
+    <nav class="tag-nav" id="tag-nav" aria-label="Tags">
+      <!-- tags injected by JS -->
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Posts list -->
+    <section id="posts-list" class="posts-grid" aria-live="polite">
+      <!-- JS will inject post cards here -->
+    </section>
+
+    <!-- Single post view (hidden until a post is opened) -->
+    <article id="post-view" class="post-view hidden" role="article">
+      <a id="back-to-list" class="back-link" href="#">← Back</a>
+      <h1 id="post-title"></h1>
+      <div class="meta">
+        <time id="post-date"></time> • <span id="post-readtime"></span>
+      </div>
+      <div id="post-content" class="post-content"></div>
+      <div id="post-tags" class="post-tags"></div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span>Pen & Pixel. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
